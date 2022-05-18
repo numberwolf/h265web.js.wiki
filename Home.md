@@ -1,6 +1,6 @@
 Welcome to the h265web.js wiki!
 
-# SDK文档
+# 使用
 
 * [【说明】API使用](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8)
 
