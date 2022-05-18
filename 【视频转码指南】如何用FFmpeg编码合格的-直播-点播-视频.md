@@ -13,14 +13,34 @@
 
 ### FFmpeg转码正确的 H.265编码视频 ###
 
-* mp4 **(MOOV BOX必须前置 `-movflags faststart`)**
+* mp4编码 **(MOOV BOX必须前置 `-movflags faststart`)**
 
 ```bash
 ffmpeg -i input.mp4 \
--vcodec libx265 -pix_fmt \
+-vcodec libx265 -pix_fmt yuv420p \
 -acodec aac -ac 2 -ar 44100 \
 -preset medium -maxrate 1000k -bufsize 1000k \
 -vtag hev1 \
+-movflags faststart \
+-y video.mp4
+```
+
+* mp4 将`moov box`前置
+
+```bash
+ffmpeg -i input.mp4 \
+-vcodec copy \
+-acodec copy \
+-movflags faststart \
+-y video.mp4
+```
+
+* 视频去除音频
+
+```bash
+ffmpeg -i input.mp4 \
+-vcodec copy \
+-an \
 -movflags faststart \
 -y video.mp4
 ```
