@@ -1,7 +1,20 @@
-## Q:`Uncaught ReferenceError: SharedArrayBuffer is not defined` 怎么解决
+<hr>
 
+## Q:报错`Uncaught ReferenceError: SharedArrayBuffer is not defined` 怎么解决
 
+#### 1) 请检查浏览器访问地址 是否为以下形式
 
+* `file://` 开头
+* `/你的目录路径/xxx/xxx/xxx.html`
+
+如果是的话，那么打开方式错误。
+
+解决方法:
+
+* 将播放器相关代码放置到 一个 HTTP服务器下。
+* 通过HTTP服务器访问。
+
+<hr>
 
 ## Q:为什么我按照 demo 集成到项目里面无法正常运行呢?
 
@@ -9,11 +22,14 @@
   由于`wasm`只支持现代浏览器对移动端的兼容可能不是那么友好,国内浏览器例如`360`,`搜狗`可能无法运行。请使用`Edge`或者
   `Chrome`
 
+<hr>
 ## Q:如何改变播放器的窗口大小呢?比如我想自定义播放器的`viewPort`?
 
 `PlayerConfig` 的`number`和`height`可能无法满足您的需求。这时候您需要手动获取播放器的实例也就是`PlayerConfig`里面的`player`的`DOM`元素。
   原生用户可以使用`document.querySelector(player容器的ID)`。使用现代框架的用户例如`vue`或者`react`可以通过`Ref`的方式进行获取。
   `Vue`用户请在`mounted`阶段获取元素对`dom`进行设置,`React`用户请在`useEffect`里面进行操作。
+
+<hr>
 
 ## Q: 我该如何在 Webpack 或者 vite 环境下使用该 SDK？
 
@@ -21,13 +37,18 @@
   请注意`index.html`文件。
   基于`Vite`的工程。就只能采用`window`的方式进行引入。因为`vite`无法识别非`esm`的模块。具体参照`vite_vue_ts`.
 
+<hr>
 ## Q: 我如果是使用 typescript 开发，我该如何获取类型提示?
 
 本`SDK`提供了`d.ts`声明文件.您如果是`webpack`用户在引入`SDK`的时候会自动获取类型提示。`Vite`用户则需要把本项目 sdk 内置的`d.ts`导入到你自己的全局`d.ts`里面以获取类型支持。
 
+<hr>
+
 ## Q: 为什么我播放 h264 或者 h265 卡顿?
 
 本`SDK`采用软解码,受限于用户设备,如果设备良好,请优先检查视频码率以及格式。
+
+<hr>
 
 ## Q: 我如果无法在该指南获取帮助,我该怎么获得帮助？
 
