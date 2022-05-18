@@ -1,4 +1,4 @@
-Welcome to the h265web.js wiki!
+<a href="/numberwolf/h265web.js/blob/master/README_EN.MD">English</a>
 
 # 一、SDK使用文档
 
