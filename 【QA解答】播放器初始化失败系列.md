@@ -2,19 +2,73 @@
 
 ## Q:报错`Uncaught ReferenceError: SharedArrayBuffer is not defined` 怎么解决
 
-#### 1) 请检查浏览器访问地址 是否为以下形式
+**1）请检查浏览器访问地址 是否为以下形式**
 
-* `file://` 开头
-* `/你的目录路径/xxx/xxx/xxx.html`
+> **定位**
+> > 地址是否为以下形式
+> > * `file://` 开头
+> > * `/你的目录路径/xxx/xxx/xxx.html`
+> > 
+> > 如果是的话，那么打开方式错误。
+> 
+> **解决**
+> > 
+> > * 将播放器相关代码放置到 一个 HTTP服务器下。
+> > * 通过HTTP服务器访问。
 
-如果是的话，那么打开方式错误。
+**2）检查HTTP服务器（以Nginx为例）**
 
-解决方法:
-
-* 将播放器相关代码放置到 一个 HTTP服务器下。
-* 通过HTTP服务器访问。
+> **定位**
+> > 是否添加了以下Headers
+> > * `Cross-Origin-Opener-Policy 'same-origin'`
+> > * `Cross-Origin-Embedder-Policy 'require-corp'`
+> > 
+> **解决**
+> > 
+> > * 添加如上headers到服务器，重启服务器即可
 
 <hr>
+
+## Q:Demo直接运行不成功
+
+**1）请检查浏览器访问地址 是否为以下形式**
+
+> **定位**
+> > 地址是否为以下形式
+> > * `file://` 开头
+> > * `/你的目录路径/xxx/xxx/xxx.html`
+> > 
+> > 如果是的话，那么打开方式错误。
+> 
+> **解决**
+> > 
+> > * 将播放器相关代码放置到 一个 HTTP服务器下。
+> > * 通过HTTP服务器访问。
+
+**2）检查HTTP服务器（以Nginx为例）**
+
+> **定位**
+> > 是否添加了以下Headers
+> > * `Cross-Origin-Opener-Policy 'same-origin'`
+> > * `Cross-Origin-Embedder-Policy 'require-corp'`
+> > 
+> **解决**
+> > 
+> > * 添加如上headers到服务器，重启服务器即可
+
+**3）其他原因**
+
+> **自我排查**
+> > * 检查`Network`里：`missile.js` 和 `wasm文件`是否加载成功
+> > * 检查`Network`里：播放URL是否404
+> > * 检查`Console`是否有报错
+> > * 检查`浏览器`是否支持`WebAssembly`：可以去[https://www.caniuse.com/#search=wasm](https://www.caniuse.com/#search=wasm)排查 
+> > * 检查`视频`是否为 README里所支持的播放格式、编码
+
+
+
+<hr>
+
 
 ## Q:为什么我按照 demo 集成到项目里面无法正常运行呢?
 
