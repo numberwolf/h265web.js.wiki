@@ -1,6 +1,6 @@
 <hr>
 
-## Q:报错`WebAssembly.Memory(): could not allocate memory` 怎么解决
+## 【QA】:报错`WebAssembly.Memory(): could not allocate memory` 怎么解决
 
 * 原因
 
