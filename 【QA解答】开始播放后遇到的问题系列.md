@@ -31,6 +31,27 @@
 
 <hr>
 
+## Q: MP4放进去以后一直加载不成功怎么办
+
+* 确认`moov box` 是否在`mdat box`之前
+    * 使用FFMpeg 确定 moov位置:
+        ```bash
+        ffprobe 视频.mp4 -v trace 2>&1 | grep 'mdat\|moov'
+        ```
+        输出如下，`type:'moov'` 在 `type:'mdat'`之前就是正常的，否则就是错误。
+        ```bash
+        [mov,mp4,m4a,3gp,3g2,mj2 @ 0x7fd30d004400] type:'moov' parent:'root' sz: 7993 36 815638
+        [mov,mp4,m4a,3gp,3g2,mj2 @ 0x7fd30d004400] type:'mvhd' parent:'moov' sz: 108 8 7985
+        [mov,mp4,m4a,3gp,3g2,mj2 @ 0x7fd30d004400] type:'trak' parent:'moov' sz: 5480 116 7985
+        [mov,mp4,m4a,3gp,3g2,mj2 @ 0x7fd30d004400] type:'trak' parent:'moov' sz: 2268 5596 7985
+        [mov,mp4,m4a,3gp,3g2,mj2 @ 0x7fd30d004400] type:'udta' parent:'moov' sz: 129 7864 7985
+        [mov,mp4,m4a,3gp,3g2,mj2 @ 0x7fd30d004400] type:'mdat' parent:'root' sz: 807609 8037 815638
+        ```
+    * 解决方法
+        * 参考 [【视频转码指南】如何用FFmpeg编码合格的 直播 点播 视频](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%A7%86%E9%A2%91%E8%BD%AC%E7%A0%81%E6%8C%87%E5%8D%97%E3%80%91%E5%A6%82%E4%BD%95%E7%94%A8FFmpeg%E7%BC%96%E7%A0%81%E5%90%88%E6%A0%BC%E7%9A%84-%E7%9B%B4%E6%92%AD-%E7%82%B9%E6%92%AD-%E8%A7%86%E9%A2%91) 的 `mp4 将moov box前置`部分
+
+<hr>
+
 ## Q:如何改变播放器的窗口大小呢?比如我想自定义播放器的`viewPort`?
 
 `PlayerConfig` 的`number`和`height`可能无法满足您的需求。这时候您需要手动获取播放器的实例也就是`PlayerConfig`里面的`player`的`DOM`元素。
