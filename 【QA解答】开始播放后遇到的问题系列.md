@@ -22,6 +22,15 @@
 
 <hr>
 
+## Q: 报错`Uncaught (in promise) DOMException: play() failed because the use didn't interact with the document first`
+
+* 因为浏览器的安全限制，不允许**自动播放**、未经用户交互情况下进行播放（一般包含音频）
+    * 解决1：在初始化播放器的配置的`extInfo`里面，开启 `autoPlay:true`
+    * 解决2：关闭浏览器 对于 自动播放的安全限制（具体方法自己百度）
+    * 解决3：视频流去掉音频即可
+
+<hr>
+
 ## Q:如何改变播放器的窗口大小呢?比如我想自定义播放器的`viewPort`?
 
 `PlayerConfig` 的`number`和`height`可能无法满足您的需求。这时候您需要手动获取播放器的实例也就是`PlayerConfig`里面的`player`的`DOM`元素。
