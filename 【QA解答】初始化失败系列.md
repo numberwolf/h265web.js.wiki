@@ -93,6 +93,15 @@
 
 <hr>
 
+## Q:报错`Uncaught Finished up all reserved function pointers. Use a higher value for RESERVED_FUNCTION_POINTERS`
+
+* 原因：你当前页面初始化的 播放器 对象过多，需要更换`SDK`内`WASM`对应版本
+
+* 更换方式
+    * 引入 missile-120func 版本
+
+<hr>
+
 
 ## Q:为什么我按照 demo 集成到项目里面无法正常运行呢?
 
