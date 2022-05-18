@@ -1,5 +1,23 @@
 <hr>
 
+## Q:报错`WebAssembly.Memory(): could not allocate memory` 怎么解决
+
+* 原因
+
+    * 当前设备内存太小
+    * 当前设备空余内存不足
+    * 当前设备 **[操作系统]**--分配-->**[浏览器]**--分配-->**[Tab标签]**--分配-->**[播放器]** 的内存不足
+
+* 解决方式
+
+    * 换一台高性能设备
+    * 关闭其他耗能（以及内存）应用、进程
+    * 换小版本WASM
+        * 引入 missile-512mb 版本
+        * 引入 missile-256mb 版本
+
+<hr>
+
 ## Q:报错`Uncaught ReferenceError: SharedArrayBuffer is not defined` 怎么解决
 
 **1）请检查浏览器访问地址 是否为以下形式**
@@ -65,7 +83,13 @@
 > > * 检查`浏览器`是否支持`WebAssembly`：可以去[https://www.caniuse.com/#search=wasm](https://www.caniuse.com/#search=wasm)排查 
 > > * 检查`视频`是否为 README里所支持的播放格式、编码
 
+<hr>
 
+## Q:报错`Access to fetch at 'http://xxx' from origin 'http://xxx' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is preset on the requested...`怎么解决
+
+* 发生了跨域
+    * 你的视频地址 与 当前播放页面不是同一个域名
+    * 需要修改你的服务器配置，允许跨域
 
 <hr>
 
