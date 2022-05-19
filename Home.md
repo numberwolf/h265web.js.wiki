@@ -22,6 +22,8 @@
 
 * [【视频转码指南】如何用FFmpeg编码合格的 直播 点播 视频](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%A7%86%E9%A2%91%E8%BD%AC%E7%A0%81%E6%8C%87%E5%8D%97%E3%80%91%E5%A6%82%E4%BD%95%E7%94%A8FFmpeg%E7%BC%96%E7%A0%81%E5%90%88%E6%A0%BC%E7%9A%84-%E7%9B%B4%E6%92%AD-%E7%82%B9%E6%92%AD-%E8%A7%86%E9%A2%91)
 
+* [【提问】ISSUE中文模板](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E6%8F%90%E9%97%AE%E3%80%91ISSUE%E4%B8%AD%E6%96%87%E6%A8%A1%E6%9D%BF)
+
 # 三、合作项目
 
 * [好用的流媒体服务 ZLMediaKit](https://github.com/ZLMediaKit/ZLMediaKit)
