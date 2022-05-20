@@ -12,7 +12,7 @@
 
     * 换一台高性能设备
     * 关闭其他耗能（以及内存）应用、进程
-    * 换小版本WASM
+    * 换小版本WASM [dist目录](https://github.com/numberwolf/h265web.js/tree/master/dist)
         * 引入 missile-512mb 版本
         * 引入 missile-256mb 版本
 
@@ -106,7 +106,7 @@
 * 原因：你当前页面初始化的 播放器 对象过多，需要更换`SDK`内`WASM`对应版本
 
 * 更换方式
-    * 引入 missile-120func 版本
+    * 引入 missile-120func 版本 [dist目录](https://github.com/numberwolf/h265web.js/tree/master/dist)
 
 <hr>
 
