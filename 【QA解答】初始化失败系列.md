@@ -41,6 +41,10 @@
 > > * `Cross-Origin-Opener-Policy 'same-origin'`
 > > * `Cross-Origin-Embedder-Policy 'require-corp'`
 > > 
+```
+        add_header Cross-Origin-Opener-Policy 'same-origin';
+        add_header Cross-Origin-Embedder-Policy 'require-corp';
+```
 > **解决**
 > > 
 > > * 添加如上headers到服务器，重启服务器即可
