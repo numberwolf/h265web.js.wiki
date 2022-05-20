@@ -45,6 +45,8 @@
         add_header Cross-Origin-Opener-Policy 'same-origin';
         add_header Cross-Origin-Embedder-Policy 'require-corp';
 ```
+> > ![image](https://user-images.githubusercontent.com/101395606/169494918-6c9e3cd4-b905-4968-825c-8804e8121b2d.png)
+> 
 > **解决**
 > > 
 > > * 添加如上headers到服务器，重启服务器即可
