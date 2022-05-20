@@ -85,6 +85,14 @@
 
 <hr>
 
+## Q:报错`Uncaught RangeError: Start offset undefined is outside the bounds of the buffer`
+
+* 检查是32还是64位系统：需要64位
+* 检查浏览器是否位支持WASM的浏览器：需要支持
+* 升级Chrome版本
+
+<hr>
+
 ## Q:报错`Access to fetch at 'http://xxx' from origin 'http://xxx' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is preset on the requested...`怎么解决
 
 * 发生了跨域
