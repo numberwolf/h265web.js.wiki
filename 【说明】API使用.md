@@ -1,4 +1,32 @@
 
+[加载播放器](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E5%8A%A0%E8%BD%BD%E6%92%AD%E6%94%BE%E5%99%A8)
+
+[获取当前播放状态](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E6%92%AD%E6%94%BE%E7%8A%B6%E6%80%81)
+
+[开始播放]
+(https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E5%BC%80%E5%A7%8B%E6%92%AD%E6%94%BE)
+
+[暂停播放](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E6%9A%82%E5%81%9C%E6%92%AD%E6%94%BE)
+
+[渲染过程中回调YUV帧数据](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E6%B8%B2%E6%9F%93%E8%BF%87%E7%A8%8B%E4%B8%AD%E5%9B%9E%E8%B0%83yuv%E5%B8%A7%E6%95%B0%E6%8D%AE)
+
+[Seek跳转到某个时刻](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#seek%E8%B7%B3%E8%BD%AC%E5%88%B0%E6%9F%90%E4%B8%AA%E6%97%B6%E5%88%BB)
+
+[调整音量](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E8%B0%83%E6%95%B4%E9%9F%B3%E9%87%8F)
+
+[获取媒资数据](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E8%8E%B7%E5%8F%96%E5%AA%92%E8%B5%84%E6%95%B0%E6%8D%AE)
+
+[全屏播放](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E5%85%A8%E5%B1%8F%E6%92%AD%E6%94%BE)
+
+[退出全屏播放](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E9%80%80%E5%87%BA%E5%85%A8%E5%B1%8F%E6%92%AD%E6%94%BE)
+
+[逐帧播放](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E9%80%90%E5%B8%A7%E6%92%AD%E6%94%BE)
+
+[截取当前帧图像](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E6%88%AA%E5%8F%96%E5%BD%93%E5%89%8D%E5%B8%A7%E5%9B%BE%E5%83%8F)
+
+[释放播放器](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E9%87%8A%E6%94%BE%E6%92%AD%E6%94%BE%E5%99%A8)
+
+
 ### 播放器API能力 ###
 
 #### 加载播放器 ####
