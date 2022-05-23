@@ -68,6 +68,22 @@
 
 <hr>
 
+## Q:播放器自动播放没有声音？
+
+* 因为Chrome等浏览器的安全策略，`为了防止有网站突然放声音吓到人所以禁止在第一次用户交互前播放声音`
+    > Chrome does not allow autoplay if the video is not muted.
+    > 
+    > So to autoplay video you need to set both autoplay and muted attribute.
+
+    * 所以我们自动播放是静音机制，用户也可以自行将`ignoreAudio`配置改为1也可以。
+
+* 那什么时候`自动播放`可以有声音呢？
+    * 根据安全策略，需要和页面有交互：
+        * 只要发生任何`点击行为`就会有声音（具体做法：比如进入之后给用户一个弹窗、或者音量直接最低，让用户手动调节【这样子就会发生点击】）
+    * 或者自行修改Chrome安全配置，允许自动播放带声音媒体。
+
+<hr>
+
 ## Q:如何改变播放器的窗口大小呢?比如我想自定义播放器的`viewPort`?
 
 `PlayerConfig` 的`number`和`height`可能无法满足您的需求。这时候您需要手动获取播放器的实例也就是`PlayerConfig`里面的`player`的`DOM`元素。
