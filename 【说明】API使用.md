@@ -3,8 +3,7 @@
 
 [获取当前播放状态](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E6%92%AD%E6%94%BE%E7%8A%B6%E6%80%81)
 
-[开始播放]
-(https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E5%BC%80%E5%A7%8B%E6%92%AD%E6%94%BE)
+[开始播放](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E5%BC%80%E5%A7%8B%E6%92%AD%E6%94%BE)
 
 [暂停播放](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E6%9A%82%E5%81%9C%E6%92%AD%E6%94%BE)
 
