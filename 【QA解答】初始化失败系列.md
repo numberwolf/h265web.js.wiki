@@ -29,6 +29,24 @@
 
 <hr>
 
+## Q:报错`Uncaught abort(Cannot enlarge memory arrays to size 1074094080 bytes (OOM). Either (1) compile with  -s TOTAL_MEMORY=X  with X higher than the current value 1073741824, (2) compile with  -s ALLOW_MEMORY_GROWTH=1 ...`
+
+* 原因
+
+    * 当前设备内存太小
+    * 当前设备空余内存不足
+    * 当前设备 **[操作系统]**--分配-->**[浏览器]**--分配-->**[Tab标签]**--分配-->**[播放器]** 的内存不足
+
+* 解决方式
+
+    * 换一台高性能设备
+    * 关闭其他耗能（以及内存）应用、进程
+    * 换小版本WASM [dist目录](https://github.com/numberwolf/h265web.js/tree/master/dist)
+        * 引入 missile-512mb 版本
+        * 引入 missile-256mb 版本
+
+<hr>
+
 ## Q:报错`Uncaught ReferenceError: SharedArrayBuffer is not defined` 怎么解决
 
 **1）请检查浏览器访问地址 是否为以下形式**
