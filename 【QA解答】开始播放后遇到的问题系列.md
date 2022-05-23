@@ -50,6 +50,10 @@
     * 解决方法
         * 参考 [【视频转码指南】如何用FFmpeg编码合格的 直播 点播 视频](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%A7%86%E9%A2%91%E8%BD%AC%E7%A0%81%E6%8C%87%E5%8D%97%E3%80%91%E5%A6%82%E4%BD%95%E7%94%A8FFmpeg%E7%BC%96%E7%A0%81%E5%90%88%E6%A0%BC%E7%9A%84-%E7%9B%B4%E6%92%AD-%E7%82%B9%E6%92%AD-%E8%A7%86%E9%A2%91) 的 `mp4 将moov box前置`部分
 
+* 大体确定MOOV的范围 调整`coreProbePart`参数大小(0-1 = 0%-100%)
+    * ![image](https://user-images.githubusercontent.com/101395606/169735005-f3ac192e-9e20-4067-b18e-52d2c784474c.png)
+
+
 <hr>
 
 ## Q:如何改变播放器的窗口大小呢?比如我想自定义播放器的`viewPort`?
