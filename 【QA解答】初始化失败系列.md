@@ -79,6 +79,8 @@
         add_header Cross-Origin-Opener-Policy 'same-origin';
         add_header Cross-Origin-Embedder-Policy 'require-corp';
 ```
+
+> > 最好在`server`下面也加一下    
 > > ![image](https://user-images.githubusercontent.com/101395606/169494918-6c9e3cd4-b905-4968-825c-8804e8121b2d.png)
 
 <hr>
