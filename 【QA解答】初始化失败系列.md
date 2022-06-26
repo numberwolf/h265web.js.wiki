@@ -50,6 +50,12 @@
 
 ## Q:报错`Uncaught ReferenceError: SharedArrayBuffer is not defined` 怎么解决
 
+### 应该用的是 `dist-multi-thread` 目录的 多线程版本包； 此版本必须 遵循 2/3条修改，并且配合`HTTPS头`才可以
+
+**0）最简单的方法 **
+
+> 切换为 `dist`目录的单线程版本，兼容性较强
+
 **1）请检查浏览器访问地址 是否为以下形式**
 
 > **定位**
