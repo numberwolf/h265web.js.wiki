@@ -155,6 +155,17 @@
 <hr>
 
 
+## Q:报错`CompileError: WebAssembly.instantiate(): expected magic word xxxxxxxxxxxxxxxxx`
+
+* 原因：你当前浏览器对WASM不支持、或者是假性支持。
+
+* 更换方式
+
+换最新chrome浏览器试试。 不要过360等国产浏览器
+
+<hr>
+
+
 ## Q:为什么我按照 demo 集成到项目里面无法正常运行呢?
 
 首先打开浏览器的控制台查看`network`选项卡是否加载了对应的`wasm`文件。如果加载了还是没有请确认浏览器
