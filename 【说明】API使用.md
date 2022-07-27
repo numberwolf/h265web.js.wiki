@@ -226,6 +226,34 @@ h265Object.snapshot(snapCanvas); // snapshot to canvas
 
 <br>
 
+#### 设置播放速率(H.264/AV1) ####
+
+|  调用函数 | 返回 | 说明 |
+|  ----  | ----  | ---- |
+| setPlaybackRate(rate)  | - | 设置倍速 默认1.0 |
+
+* 示例
+
+```javascript
+h265Object.setPlaybackRate(0.5);
+```
+
+<br>
+
+#### 获取当前播放速率(H.264/AV1) ####
+
+|  调用函数 | 返回 | 说明 |
+|  ----  | ----  | ---- |
+| getPlaybackRate()  | - | 截取当前帧图像 |
+
+* 示例
+
+```javascript
+let rate = h265Object.getPlaybackRate();
+```
+
+<br>
+
 
 
 
