@@ -12,6 +12,7 @@
 * [截取当前帧图像](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E6%88%AA%E5%8F%96%E5%BD%93%E5%89%8D%E5%B8%A7%E5%9B%BE%E5%83%8F)
 * [设置播放速率(H.264/AV1)](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E8%AE%BE%E7%BD%AE%E6%92%AD%E6%94%BE%E9%80%9F%E7%8E%87h264av1)
 * [获取当前播放速率(H.264/AV1)](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E6%92%AD%E6%94%BE%E9%80%9F%E7%8E%87h264av1)
+* [Resize缩放](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#resize)
 * [释放播放器](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90%E8%AF%B4%E6%98%8E%E3%80%91API%E4%BD%BF%E7%94%A8#%E9%87%8A%E6%94%BE%E6%92%AD%E6%94%BE%E5%99%A8)
 
 ### 播放器API能力 ###
@@ -262,7 +263,7 @@ let rate = h265Object.getPlaybackRate();
 | ---- | ---- | ----|
 | resize(width, height) | true/false | resize |
 
-
+<br>
 
 
 #### 释放播放器 ####
