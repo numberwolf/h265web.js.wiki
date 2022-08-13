@@ -246,7 +246,7 @@ h265Object.setPlaybackRate(0.5);
 
 |  调用函数 | 返回 | 说明 |
 |  ----  | ----  | ---- |
-| getPlaybackRate()  | - | 截取当前帧图像 |
+| getPlaybackRate()  | Double | 截取当前帧图像 |
 
 * 示例
 
@@ -255,6 +255,12 @@ let rate = h265Object.getPlaybackRate();
 ```
 
 <br>
+
+#### resize ####
+
+|  调用函数 | 返回 | 说明 |
+| ---- | ---- | ----|
+| resize(width, height) | true/false | resize |
 
 
 
