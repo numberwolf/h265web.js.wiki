@@ -1,3 +1,4 @@
+* [Q:为什么我的265没有走硬解码播放 而走了软解码很卡？或者为什么硬解码播放提示 IO 失败?](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90QA%E8%A7%A3%E7%AD%94%E3%80%91%E5%BC%80%E5%A7%8B%E6%92%AD%E6%94%BE%E5%90%8E%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%E7%B3%BB%E5%88%97#q%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E7%9A%84265%E6%B2%A1%E6%9C%89%E8%B5%B0%E7%A1%AC%E8%A7%A3%E7%A0%81%E6%92%AD%E6%94%BE-%E8%80%8C%E8%B5%B0%E4%BA%86%E8%BD%AF%E8%A7%A3%E7%A0%81%E5%BE%88%E5%8D%A1%E6%88%96%E8%80%85%E4%B8%BA%E4%BB%80%E4%B9%88%E7%A1%AC%E8%A7%A3%E7%A0%81%E6%92%AD%E6%94%BE%E6%8F%90%E7%A4%BA-io-%E5%A4%B1%E8%B4%A5)
 * [Q: 为什么我播放 HEVC/H.265编码视频 卡顿?](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90QA%E8%A7%A3%E7%AD%94%E3%80%91%E5%BC%80%E5%A7%8B%E6%92%AD%E6%94%BE%E5%90%8E%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%E7%B3%BB%E5%88%97#q-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E6%92%AD%E6%94%BE-hevch265%E7%BC%96%E7%A0%81%E8%A7%86%E9%A2%91-%E5%8D%A1%E9%A1%BF)
 * [Q: 报错Uncaught (in promise) DOMException: play() failed because the use didn't interact with the document first](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90QA%E8%A7%A3%E7%AD%94%E3%80%91%E5%BC%80%E5%A7%8B%E6%92%AD%E6%94%BE%E5%90%8E%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%E7%B3%BB%E5%88%97#q-%E6%8A%A5%E9%94%99uncaught-in-promise-domexception-play-failed-because-the-use-didnt-interact-with-the-document-first)
 * [Q: MP4放进去以后一直加载不成功怎么办](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90QA%E8%A7%A3%E7%AD%94%E3%80%91%E5%BC%80%E5%A7%8B%E6%92%AD%E6%94%BE%E5%90%8E%E9%81%87%E5%88%B0%E7%9A%84%E9%97%AE%E9%A2%98%E7%B3%BB%E5%88%97#q-mp4%E6%94%BE%E8%BF%9B%E5%8E%BB%E4%BB%A5%E5%90%8E%E4%B8%80%E7%9B%B4%E5%8A%A0%E8%BD%BD%E4%B8%8D%E6%88%90%E5%8A%9F%E6%80%8E%E4%B9%88%E5%8A%9E)
@@ -17,6 +18,12 @@
 * 硬解码播放失败
     * MP4: 你的MP4是否是 hvc1 的tag? 请参考WIKI 实例的ffmpeg转码 加命令 -vtag hvc1 -movflags faststart
     * FLV: 你的FLV Chunk 是否是标准的
+
+* 判断浏览器是否支持 265硬解：(JS代码)
+```javascript
+if (MediaSource.isTypeSupported('video/mp4;codecs=hvc1.1.1.L63.B0"') === true) alert("支持");
+else alert("不支持");
+```
 
 ## Q: 为什么我播放 HEVC/H.265编码视频 卡顿?
 
