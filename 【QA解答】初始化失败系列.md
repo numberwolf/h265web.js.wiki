@@ -13,6 +13,15 @@
 
 <hr>
 
+## Q:为什么我的265没有走硬解码播放 而走了软解码很卡？或者为什么硬解码播放提示 IO 失败?
+
+* 原因
+
+    * 你的浏览器不支持硬解码，所以会根据策略走CPU软解码
+    * 硬解码播放失败
+        * MP4: 你的MP4是否是 hvc1 的tag? 请参考WIKI 实例的ffmpeg转码 加命令 `-vtag hvc1 -movflags faststart`
+        * FLV: 你的FLV Chunk 是否是标准的
+
 ## Q:报错`WebAssembly.Memory(): could not allocate memory` 怎么解决
 
 * 原因
