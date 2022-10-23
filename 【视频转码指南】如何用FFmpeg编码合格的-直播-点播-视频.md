@@ -24,7 +24,7 @@ ffmpeg -i input.mp4 \
 -vcodec libx265 -pix_fmt yuv420p \
 -acodec aac -ac 2 -ar 44100 \
 -preset medium -maxrate 1000k -bufsize 1000k \
--vtag hev1 \
+-vtag hvc1 \
 -movflags faststart \
 -y video.mp4
 ```
