@@ -23,6 +23,12 @@
         * MP4: 你的MP4是否是 hvc1 的tag? 请参考WIKI 实例的ffmpeg转码 加命令 `-vtag hvc1 -movflags faststart`
         * FLV: 你的FLV Chunk 是否是标准的
 
+* 判断浏览器是否支持 265硬解：(JS代码)
+```javascript
+if (MediaSource.isTypeSupported('video/mp4;codecs=hvc1.1.1.L63.B0"') === true) alert("支持");
+else alert("不支持");
+```
+
 ## Q:报错`WebAssembly.Memory(): could not allocate memory` 怎么解决
 
 * 原因
