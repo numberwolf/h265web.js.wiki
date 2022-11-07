@@ -1,3 +1,7 @@
+* [Q: MP4放进去以后一直加载不成功怎么办](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90QA%E8%A7%A3%E7%AD%94%E3%80%91%E5%88%9D%E5%A7%8B%E5%8C%96%E5%A4%B1%E8%B4%A5%E7%B3%BB%E5%88%97#q-mp4%E6%94%BE%E8%BF%9B%E5%8E%BB%E4%BB%A5%E5%90%8E%E4%B8%80%E7%9B%B4%E5%8A%A0%E8%BD%BD%E4%B8%8D%E6%88%90%E5%8A%9F%E6%80%8E%E4%B9%88%E5%8A%9E)
+* [Q:为什么HEVC/H.265裸流放进去不能播放？](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90QA%E8%A7%A3%E7%AD%94%E3%80%91%E5%88%9D%E5%A7%8B%E5%8C%96%E5%A4%B1%E8%B4%A5%E7%B3%BB%E5%88%97#q%E4%B8%BA%E4%BB%80%E4%B9%88hevch265%E8%A3%B8%E6%B5%81%E6%94%BE%E8%BF%9B%E5%8E%BB%E4%B8%8D%E8%83%BD%E6%92%AD%E6%94%BE)
+* [Q:播放器自动播放没有声音？](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90QA%E8%A7%A3%E7%AD%94%E3%80%91%E5%88%9D%E5%A7%8B%E5%8C%96%E5%A4%B1%E8%B4%A5%E7%B3%BB%E5%88%97#q%E6%92%AD%E6%94%BE%E5%99%A8%E8%87%AA%E5%8A%A8%E6%92%AD%E6%94%BE%E6%B2%A1%E6%9C%89%E5%A3%B0%E9%9F%B3)
+* [Q:为什么有些看完QA和咨询后 发现有些视频可以在VLC播放 但是不能在网页播放？](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90QA%E8%A7%A3%E7%AD%94%E3%80%91%E5%88%9D%E5%A7%8B%E5%8C%96%E5%A4%B1%E8%B4%A5%E7%B3%BB%E5%88%97#q%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E4%BA%9B%E7%9C%8B%E5%AE%8Cqa%E5%92%8C%E5%92%A8%E8%AF%A2%E5%90%8E-%E5%8F%91%E7%8E%B0%E6%9C%89%E4%BA%9B%E8%A7%86%E9%A2%91%E5%8F%AF%E4%BB%A5%E5%9C%A8vlc%E6%92%AD%E6%94%BE-%E4%BD%86%E6%98%AF%E4%B8%8D%E8%83%BD%E5%9C%A8%E7%BD%91%E9%A1%B5%E6%92%AD%E6%94%BE)
 * [Q:为什么我的265没有走硬解码播放 而走了软解码很卡？或者为什么硬解码播放提示 IO 失败?](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90QA%E8%A7%A3%E7%AD%94%E3%80%91%E5%88%9D%E5%A7%8B%E5%8C%96%E5%A4%B1%E8%B4%A5%E7%B3%BB%E5%88%97#q%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E7%9A%84265%E6%B2%A1%E6%9C%89%E8%B5%B0%E7%A1%AC%E8%A7%A3%E7%A0%81%E6%92%AD%E6%94%BE-%E8%80%8C%E8%B5%B0%E4%BA%86%E8%BD%AF%E8%A7%A3%E7%A0%81%E5%BE%88%E5%8D%A1%E6%88%96%E8%80%85%E4%B8%BA%E4%BB%80%E4%B9%88%E7%A1%AC%E8%A7%A3%E7%A0%81%E6%92%AD%E6%94%BE%E6%8F%90%E7%A4%BA-io-%E5%A4%B1%E8%B4%A5)
 * [Q:报错WebAssembly.Memory(): could not allocate memory 怎么解决](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90QA%E8%A7%A3%E7%AD%94%E3%80%91%E5%88%9D%E5%A7%8B%E5%8C%96%E5%A4%B1%E8%B4%A5%E7%B3%BB%E5%88%97#q%E6%8A%A5%E9%94%99webassemblymemory-could-not-allocate-memory-%E6%80%8E%E4%B9%88%E8%A7%A3%E5%86%B3)
 * [Q:报错Uncaught abort(Cannot enlarge memory arrays to size 1074094080 bytes (OOM). Either (1) compile with -s TOTAL_MEMORY=X with X higher than the current value 1073741824, (2) compile with -s ALLOW_MEMORY_GROWTH=1 ...](https://github.com/numberwolf/h265web.js/wiki/%E3%80%90QA%E8%A7%A3%E7%AD%94%E3%80%91%E5%88%9D%E5%A7%8B%E5%8C%96%E5%A4%B1%E8%B4%A5%E7%B3%BB%E5%88%97#q%E6%8A%A5%E9%94%99uncaught-abortcannot-enlarge-memory-arrays-to-size-1074094080-bytes-oom-either-1-compile-with---s-total_memoryx--with-x-higher-than-the-current-value-1073741824-2-compile-with---s-allow_memory_growth1-)
@@ -69,12 +73,6 @@
 * 2）表面原因：
 
 > 背景：目前 265是我们自己写的播放内核，但是264是【引用 1】条件的浏览器内核。所以 probe transmux decode等失败。
-
-## Q:如何改变播放器的窗口大小呢?比如我想自定义播放器的`viewPort`?
-
-`PlayerConfig` 的`number`和`height`可能无法满足您的需求。这时候您需要手动获取播放器的实例也就是`PlayerConfig`里面的`player`的`DOM`元素。
-  原生用户可以使用`document.querySelector(player容器的ID)`。使用现代框架的用户例如`vue`或者`react`可以通过`Ref`的方式进行获取。
-  `Vue`用户请在`mounted`阶段获取元素对`dom`进行设置,`React`用户请在`useEffect`里面进行操作。
 
 <hr>
 
