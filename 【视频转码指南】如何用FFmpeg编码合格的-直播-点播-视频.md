@@ -29,7 +29,7 @@ ffmpeg -i input.mp4 \
 -y video.mp4
 ```
 
-* mp4 将`moov box`前置
+* mp4 将`moov box`前置（不转码方法）
 
 ```bash
 ffmpeg -i input.mp4 \
