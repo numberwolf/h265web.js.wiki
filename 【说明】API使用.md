@@ -247,7 +247,7 @@ h265Object.setPlaybackRate(0.5);
 
 |  调用函数 | 返回 | 说明 |
 |  ----  | ----  | ---- |
-| getPlaybackRate()  | Double | 截取当前帧图像 |
+| getPlaybackRate()  | Double | 获取当前速率 |
 
 * 示例
 
